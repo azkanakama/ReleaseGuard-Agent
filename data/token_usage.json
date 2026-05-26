@@ -1,0 +1,35 @@
+{
+  "agents": {
+    "prd_reader": {
+      "prompt_tokens": 2800,
+      "completion_tokens": 1400
+    },
+    "changelog_analyzer": {
+      "prompt_tokens": 1600,
+      "completion_tokens": 900
+    },
+    "qa_signal": {
+      "prompt_tokens": 2200,
+      "completion_tokens": 1100
+    },
+    "bug_risk_mapper": {
+      "prompt_tokens": 1800,
+      "completion_tokens": 1000
+    },
+    "blocker_ownership": {
+      "prompt_tokens": 1500,
+      "completion_tokens": 800
+    },
+    "release_readiness_scorer": {
+      "prompt_tokens": 2000,
+      "completion_tokens": 1200
+    },
+    "executive_release_memo": {
+      "prompt_tokens": 3000,
+      "completion_tokens": 1800
+    }
+  },
+  "total_prompt_tokens": 14900,
+  "total_completion_tokens": 8200,
+  "total_tokens": 23100
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "BUG-1042",
+    "title": "OAuth token refresh race condition",
+    "severity": "P1",
+    "status": "fix-pending",
+    "owner": "auth-team",
+    "blocking": true
+  },
+  {
+    "id": "BUG-1051",
+    "title": "Dashboard export CSV encoding for CJK",
+    "severity": "P2",
+    "status": "resolved",
+    "owner": "frontend-team",
+    "blocking": false
+  },
+  {
+    "id": "BUG-1053",
+    "title": "API gateway timeout on cold start",
+    "severity": "P2",
+    "status": "resolved",
+    "owner": "platform-team",
+    "blocking": false
+  },
+  {
+    "id": "BUG-1058",
+    "title": "Dashboard perf regression on large datasets",
+    "severity": "P2",
+    "status": "open",
+    "owner": "frontend-team",
+    "blocking": false
+  },
+  {
+    "id": "BUG-1061",
+    "title": "Legacy-auth redirect 404",
+    "severity": "P3",
+    "status": "known-wontfix",
+    "owner": "auth-team",
+    "blocking": false
+  },
+  {
+    "id": "BUG-1063",
+    "title": "Log format inconsistency in EU cluster",
+    "severity": "P3",
+    "status": "open",
+    "owner": "platform-team",
+    "blocking": false
+  },
+  {
+    "id": "BUG-1067",
+    "title": "Tooltip missing on region selector",
+    "severity": "P3",
+    "status": "open",
+    "owner": "frontend-team",
+    "blocking": false
+  }
+]

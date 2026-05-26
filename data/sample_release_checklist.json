@@ -1,0 +1,56 @@
+{
+  "release": "v2.4.0",
+  "target_date": "2026-05-28",
+  "checklist": [
+    {
+      "item": "PRD reviewed and signed off",
+      "status": "done",
+      "owner": "product-team"
+    },
+    {
+      "item": "EU cluster load test at 10k rps",
+      "status": "done",
+      "owner": "infra-team"
+    },
+    {
+      "item": "APAC cluster load test at 8k rps",
+      "status": "done",
+      "owner": "infra-team"
+    },
+    {
+      "item": "OAuth token race condition fixed",
+      "status": "pending",
+      "owner": "auth-team"
+    },
+    {
+      "item": "Dashboard export UTF-8 verified",
+      "status": "done",
+      "owner": "frontend-team"
+    },
+    {
+      "item": "Failover chaos test passed",
+      "status": "done",
+      "owner": "sre-team"
+    },
+    {
+      "item": "DNS propagation confirmed",
+      "status": "pending",
+      "owner": "infra-team"
+    },
+    {
+      "item": "TLS certificates rotated",
+      "status": "done",
+      "owner": "security-team"
+    },
+    {
+      "item": "Changelog reviewed",
+      "status": "done",
+      "owner": "docs-team"
+    },
+    {
+      "item": "Rollback plan documented",
+      "status": "done",
+      "owner": "sre-team"
+    }
+  ]
+}
